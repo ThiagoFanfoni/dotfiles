@@ -48,8 +48,8 @@ if OS.linux?
     bubblewrap
   ].each { |name| brew name }
 end
-
 ####################
+
 %w[
   azure-cli
   gcloud-cli
