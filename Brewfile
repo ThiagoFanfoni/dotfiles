@@ -119,7 +119,6 @@ end
   ripgrep
   ruby
   rust
-  siderolabs/tap/omnictl
   siderolabs/tap/talosctl
   sshpass
   staticcheck

@@ -6,3 +6,4 @@ terminal_progress = true
 
 [tools]
 amazon-ecr-credential-helper = "latest"
+omnictl = "1.13.3"
