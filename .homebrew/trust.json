@@ -6,6 +6,7 @@
     "aws/tap/eksctl",
     "hashicorp/tap/sentinel",
     "hashicorp/tap/terraform",
+    "siderolabs/tap/omnictl",
     "siderolabs/tap/talosctl"
   ],
   "trustedtaps": [
