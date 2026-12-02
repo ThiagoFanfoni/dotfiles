@@ -54,7 +54,7 @@ ZSH_THEME="robbyrussell"
 zstyle :omz:plugins:ssh-agent quiet yes
 zstyle :omz:plugins:ssh-agent lazy yes
 zstyle :omz:plugins:ssh-agent lifetime 4h
-zstyle ':completion:*:*:-command-:*:*' ignored-patterns 'kubectl-*' 'kubectx_*'
+zstyle ':completion:*:*:-command-:*:*' ignored-patterns 'kubectl-*' 'kubectx_*' 'OMNI_*'
 
 plugins=(
   ${commands[(e)aws]:+aws}
@@ -79,6 +79,10 @@ fi
 
 if ((${+commands[kustomize]} && ${+functions[compdef]})); then
   source <("${commands[kustomize]}" completion zsh)
+fi
+
+if ((${+commands[omnictl]} && ${+functions[compdef]})); then
+  source <("${commands[omnictl]}" completion zsh)
 fi
 
 aws-clear() {
