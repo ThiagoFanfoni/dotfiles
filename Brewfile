@@ -134,6 +134,7 @@ end
   utftex
   uv
   viddy
+  virtctl
   virtualenvwrapper
   visidata
   wget
