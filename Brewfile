@@ -30,6 +30,7 @@ if OS.mac?
     keka
     logi-options+
     music-decoy
+    neovide-app
     session-manager-plugin
     whatsapp
   ].each { |name| cask name }
@@ -46,6 +47,7 @@ if OS.linux?
   # Formulas
   %w[
     bubblewrap
+    neovide
   ].each { |name| brew name }
 end
 ####################
