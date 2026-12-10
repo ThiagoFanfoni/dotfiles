@@ -40,6 +40,7 @@ fi
 
 if ((${+commands[nvim]})); then
   export EDITOR='nvim'
+  export NVIM_LOG_FILE=/dev/null
   alias vim='nvim'
 else
   export EDITOR=vi
