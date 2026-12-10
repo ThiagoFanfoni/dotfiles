@@ -1,6 +1,7 @@
+/.stowrc
+/Brewfile
 ^\.git$
 ^\.gitignore$
-^\.stow-global-ignore$
 ^\.pre-commit-config\.yaml$
+^\.stow-global-ignore$
 ^gitconfig\..*$
-/Brewfile
