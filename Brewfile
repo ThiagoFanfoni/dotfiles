@@ -13,6 +13,7 @@ if OS.mac?
   # Formulas
   %w[
     mas
+    watch
   ].each { |name| brew name }
 
   # Mac Casks
