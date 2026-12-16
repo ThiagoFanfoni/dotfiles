@@ -102,6 +102,7 @@ end
   kubectx
   kustomize
   lazygit
+  libvirt
   lsd
   lua
   luacheck
