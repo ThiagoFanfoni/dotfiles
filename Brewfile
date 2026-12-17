@@ -80,7 +80,6 @@ end
   fzf
   gcc
   gh
-  ghostscript
   gitleaks
   glab
   go
