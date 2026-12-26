@@ -26,24 +26,24 @@ if vim.g.neovide then
   end
 end
 
--- local function toggle_terminal()
---   if vim.bo.buftype == "terminal" then
---     vim.cmd("hide")
---     return
---   end
---
---   for _, term in ipairs(Snacks.terminal.list()) do
---     if term:buf_valid() and term.win and vim.api.nvim_win_is_valid(term.win) then
---       term:hide()
---       return
---     end
---   end
---
---   Snacks.terminal.focus(nil, { cwd = vim.fn.expand("%:p:h") })
--- end
+local function toggle_terminal()
+  if vim.bo.buftype == "terminal" then
+    vim.cmd("hide")
+    return
+  end
 
--- vim.keymap.set({ "n", "t" }, "<C-`>", toggle_terminal, { desc = "Terminal (Buffer Dir)" })
--- vim.keymap.set({ "n", "t" }, "<C-'>", toggle_terminal, { desc = "Terminal (Buffer Dir)" })
+  for _, term in ipairs(Snacks.terminal.list()) do
+    if term:buf_valid() and term.win and vim.api.nvim_win_is_valid(term.win) then
+      term:hide()
+      return
+    end
+  end
+
+  Snacks.terminal.focus(nil, { cwd = vim.fn.expand("%:p:h") })
+end
+
+vim.keymap.set({ "n", "t" }, "<C-`>", toggle_terminal, { desc = "Terminal (Buffer Dir)" })
+vim.keymap.set({ "n", "t" }, "<C-'>", toggle_terminal, { desc = "Terminal (Buffer Dir)" })
 vim.keymap.set("t", "<Esc><Esc>", [[<C-\><C-n>]], { desc = "Exit terminal mode" })
 
 vim.keymap.set("n", "<A-Up>", "<cmd>resize +2<cr>", { desc = "Increase Window Height" })
