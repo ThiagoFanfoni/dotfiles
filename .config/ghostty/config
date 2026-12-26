@@ -20,7 +20,6 @@ keybind = alt+left=unbind
 keybind = alt+right=unbind
 keybind = super+s=text:\x13
 macos-option-as-alt = true
-clipboard-read = allow
 
 # Close on exit
 quit-after-last-window-closed = true
