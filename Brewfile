@@ -49,6 +49,7 @@ if OS.linux?
   %w[
     bubblewrap
     neovide
+    wl-clipboard
   ].each { |name| brew name }
 end
 ####################
