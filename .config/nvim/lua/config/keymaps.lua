@@ -55,7 +55,6 @@ end
 
 vim.keymap.set({ "n", "t" }, "<C-`>", toggle_terminal, { desc = "Terminal (Buffer Dir)" })
 vim.keymap.set({ "n", "t" }, "<C-'>", toggle_terminal, { desc = "Terminal (Buffer Dir)" })
-vim.keymap.set("t", "<Esc><Esc>", [[<C-\><C-n>]], { desc = "Exit terminal mode" })
 
 vim.keymap.set("n", "<A-Up>", "<cmd>resize +2<cr>", { desc = "Increase Window Height" })
 vim.keymap.set("n", "<A-Down>", "<cmd>resize -2<cr>", { desc = "Decrease Window Height" })

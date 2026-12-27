@@ -4,6 +4,24 @@ return {
   opts = {
     dashboard = { enabled = false },
 
+    lazygit = {
+      config = {
+        gui = {
+          theme = {
+            activeBorderColor = { "#ff9e64", "bold" },
+            cherryPickedCommitBgColor = { "#bb9af7" },
+            cherryPickedCommitFgColor = { "#16161e" },
+            defaultFgColor = { "#e6edff" },
+            inactiveBorderColor = { "#5672a0" },
+            optionsTextColor = { "#65baff" },
+            searchingActiveBorderColor = { "#ff9e64", "bold" },
+            selectedLineBgColor = { "#254785" },
+            unstagedChangesColor = { "#ff5370" },
+          },
+        },
+      },
+    },
+
     picker = {
       layout = {
         fullscreen = true,
