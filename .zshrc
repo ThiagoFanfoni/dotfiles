@@ -116,10 +116,6 @@ aws-region() {
   asr "${region}"
 }
 
-lazygit() {
-  command lazygit --use-config-file="${HOME}/.config/lazygit/config.yml" "$@"
-}
-
 ((${+commands[bat]})) && alias cat='bat -p'
 ((${+commands[codex]})) && alias codex='codex --no-alt-screen'
 ((${+commands[lsd]})) && alias ls='lsd'
