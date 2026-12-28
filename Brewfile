@@ -33,6 +33,7 @@ if OS.mac?
     music-decoy
     neovide-app
     session-manager-plugin
+    temurin
     whatsapp
   ].each { |name| cask name }
 
@@ -93,7 +94,6 @@ end
   helm-docs
   iam-policy-json-to-terraform
   imagemagick
-  java
   jq
   kind
   kondo
